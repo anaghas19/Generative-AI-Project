@@ -1,0 +1,15 @@
+{
+  "model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "resolution": 1024,
+  "steps": 30,
+  "guidance_scale": 7.0,
+  "seeds": [
+    0
+  ],
+  "prompt_template": "{subject}, {aesthetic} style",
+  "n_images": 100,
+  "gpu": "Tesla T4",
+  "cpu_offload": false,
+  "sec_per_image_mean": 29.97,
+  "total_generation_minutes": 50.0
+}

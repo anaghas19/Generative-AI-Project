@@ -1,0 +1,59 @@
+{
+  "clip_model": "openai/clip-vit-large-patch14",
+  "templates": [
+    "a photo with a {} aesthetic.",
+    "an image in {} style.",
+    "{} aesthetic.",
+    "a {} style picture."
+  ],
+  "results": [
+    {
+      "aesthetic": "dreamcore",
+      "n": 20,
+      "accuracy": 0.35,
+      "accuracy_se": 0.1066536450385077,
+      "clip_score_mean": 24.741456985473633,
+      "clip_score_std": 2.378478765487671
+    },
+    {
+      "aesthetic": "clean girl",
+      "n": 20,
+      "accuracy": 0.75,
+      "accuracy_se": 0.09682458365518543,
+      "clip_score_mean": 25.677820205688477,
+      "clip_score_std": 1.6703827381134033
+    },
+    {
+      "aesthetic": "dark cottagecore",
+      "n": 20,
+      "accuracy": 1.0,
+      "accuracy_se": 0.0,
+      "clip_score_mean": 26.013010025024414,
+      "clip_score_std": 2.030791759490967
+    },
+    {
+      "aesthetic": "sunkissed",
+      "n": 20,
+      "accuracy": 1.0,
+      "accuracy_se": 0.0,
+      "clip_score_mean": 25.057693481445312,
+      "clip_score_std": 2.8821780681610107
+    },
+    {
+      "aesthetic": "cyberpunk",
+      "n": 20,
+      "accuracy": 0.9,
+      "accuracy_se": 0.06708203932499368,
+      "clip_score_mean": 29.34151268005371,
+      "clip_score_std": 2.7771694660186768
+    },
+    {
+      "aesthetic": "ALL",
+      "n": 100,
+      "accuracy": 0.8,
+      "accuracy_se": 0.04,
+      "clip_score_mean": 26.166296005249023,
+      "clip_score_std": 2.869723320007324
+    }
+  ]
+}

@@ -13,7 +13,10 @@
       "accuracy": 0.35,
       "accuracy_se": 0.1066536450385077,
       "clip_score_mean": 24.741456985473633,
-      "clip_score_std": 2.378478765487671
+      "clip_score_std": 2.378478765487671,
+      "ref_accuracy": 0.25,
+      "ref_accuracy_se": 0.09682458365518543,
+      "ref_sim_own_mean": 0.7471407055854797
     },
     {
       "aesthetic": "clean girl",
@@ -21,7 +24,10 @@
       "accuracy": 0.75,
       "accuracy_se": 0.09682458365518543,
       "clip_score_mean": 25.677820205688477,
-      "clip_score_std": 1.6703827381134033
+      "clip_score_std": 1.6703827381134033,
+      "ref_accuracy": 0.4,
+      "ref_accuracy_se": 0.10954451150103323,
+      "ref_sim_own_mean": 0.7204137444496155
     },
     {
       "aesthetic": "dark cottagecore",
@@ -29,7 +35,10 @@
       "accuracy": 1.0,
       "accuracy_se": 0.0,
       "clip_score_mean": 26.013010025024414,
-      "clip_score_std": 2.030791759490967
+      "clip_score_std": 2.030791759490967,
+      "ref_accuracy": 0.85,
+      "ref_accuracy_se": 0.07984359711335656,
+      "ref_sim_own_mean": 0.7868882417678833
     },
     {
       "aesthetic": "sunkissed",
@@ -37,7 +46,10 @@
       "accuracy": 1.0,
       "accuracy_se": 0.0,
       "clip_score_mean": 25.057693481445312,
-      "clip_score_std": 2.8821780681610107
+      "clip_score_std": 2.8821780681610107,
+      "ref_accuracy": 0.2,
+      "ref_accuracy_se": 0.0894427190999916,
+      "ref_sim_own_mean": 0.7707033157348633
     },
     {
       "aesthetic": "cyberpunk",
@@ -45,7 +57,10 @@
       "accuracy": 0.9,
       "accuracy_se": 0.06708203932499368,
       "clip_score_mean": 29.34151268005371,
-      "clip_score_std": 2.7771694660186768
+      "clip_score_std": 2.7771694660186768,
+      "ref_accuracy": 0.9,
+      "ref_accuracy_se": 0.06708203932499368,
+      "ref_sim_own_mean": 0.7442702054977417
     },
     {
       "aesthetic": "ALL",
@@ -53,7 +68,10 @@
       "accuracy": 0.8,
       "accuracy_se": 0.04,
       "clip_score_mean": 26.166296005249023,
-      "clip_score_std": 2.869723320007324
+      "clip_score_std": 2.869723320007324,
+      "ref_accuracy": 0.52,
+      "ref_accuracy_se": 0.049959983987187186,
+      "ref_sim_own_mean": 0.7538831830024719
     }
   ]
 }

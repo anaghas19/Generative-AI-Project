@@ -1,101 +1,101 @@
-file,aesthetic,predicted,correct,clip_score
-outputs/baseline/dreamcore/a_forest_seed0.png,dreamcore,dark cottagecore,False,21.763956
-outputs/baseline/clean_girl/a_forest_seed0.png,clean girl,dark cottagecore,False,25.45609
-outputs/baseline/dark_cottagecore/a_forest_seed0.png,dark cottagecore,dark cottagecore,True,24.593834
-outputs/baseline/sunkissed/a_forest_seed0.png,sunkissed,sunkissed,True,25.193188
-outputs/baseline/cyberpunk/a_forest_seed0.png,cyberpunk,dreamcore,False,27.382236
-outputs/baseline/dreamcore/a_mountain_landscape_seed0.png,dreamcore,sunkissed,False,25.17974
-outputs/baseline/clean_girl/a_mountain_landscape_seed0.png,clean girl,clean girl,True,26.445627
-outputs/baseline/dark_cottagecore/a_mountain_landscape_seed0.png,dark cottagecore,dark cottagecore,True,24.441292
-outputs/baseline/sunkissed/a_mountain_landscape_seed0.png,sunkissed,sunkissed,True,25.919565
-outputs/baseline/cyberpunk/a_mountain_landscape_seed0.png,cyberpunk,dreamcore,False,25.199213
-outputs/baseline/dreamcore/the_ocean_seed0.png,dreamcore,dreamcore,True,22.618061
-outputs/baseline/clean_girl/the_ocean_seed0.png,clean girl,sunkissed,False,26.005915
-outputs/baseline/dark_cottagecore/the_ocean_seed0.png,dark cottagecore,dark cottagecore,True,24.364222
-outputs/baseline/sunkissed/the_ocean_seed0.png,sunkissed,sunkissed,True,23.946016
-outputs/baseline/cyberpunk/the_ocean_seed0.png,cyberpunk,cyberpunk,True,26.191458
-outputs/baseline/dreamcore/a_beach_seed0.png,dreamcore,sunkissed,False,23.865782
-outputs/baseline/clean_girl/a_beach_seed0.png,clean girl,sunkissed,False,23.8871
-outputs/baseline/dark_cottagecore/a_beach_seed0.png,dark cottagecore,dark cottagecore,True,26.770401
-outputs/baseline/sunkissed/a_beach_seed0.png,sunkissed,sunkissed,True,21.015533
-outputs/baseline/cyberpunk/a_beach_seed0.png,cyberpunk,cyberpunk,True,30.765162
-outputs/baseline/dreamcore/a_lake_seed0.png,dreamcore,dreamcore,True,25.284666
-outputs/baseline/clean_girl/a_lake_seed0.png,clean girl,clean girl,True,28.654713
-outputs/baseline/dark_cottagecore/a_lake_seed0.png,dark cottagecore,dark cottagecore,True,28.42983
-outputs/baseline/sunkissed/a_lake_seed0.png,sunkissed,sunkissed,True,22.398605
-outputs/baseline/cyberpunk/a_lake_seed0.png,cyberpunk,cyberpunk,True,26.379044
-outputs/baseline/dreamcore/a_flower_field_seed0.png,dreamcore,dreamcore,True,27.733505
-outputs/baseline/clean_girl/a_flower_field_seed0.png,clean girl,clean girl,True,27.223734
-outputs/baseline/dark_cottagecore/a_flower_field_seed0.png,dark cottagecore,dark cottagecore,True,26.81126
-outputs/baseline/sunkissed/a_flower_field_seed0.png,sunkissed,sunkissed,True,27.986643
-outputs/baseline/cyberpunk/a_flower_field_seed0.png,cyberpunk,cyberpunk,True,30.1031
-outputs/baseline/dreamcore/a_garden_seed0.png,dreamcore,dark cottagecore,False,23.051136
-outputs/baseline/clean_girl/a_garden_seed0.png,clean girl,clean girl,True,26.603216
-outputs/baseline/dark_cottagecore/a_garden_seed0.png,dark cottagecore,dark cottagecore,True,27.90158
-outputs/baseline/sunkissed/a_garden_seed0.png,sunkissed,sunkissed,True,24.275564
-outputs/baseline/cyberpunk/a_garden_seed0.png,cyberpunk,cyberpunk,True,30.231016
-outputs/baseline/dreamcore/a_plant_seed0.png,dreamcore,dreamcore,True,26.2344
-outputs/baseline/clean_girl/a_plant_seed0.png,clean girl,clean girl,True,26.816767
-outputs/baseline/dark_cottagecore/a_plant_seed0.png,dark cottagecore,dark cottagecore,True,25.554392
-outputs/baseline/sunkissed/a_plant_seed0.png,sunkissed,sunkissed,True,27.493881
-outputs/baseline/cyberpunk/a_plant_seed0.png,cyberpunk,cyberpunk,True,31.894154
-outputs/baseline/dreamcore/an_animal_seed0.png,dreamcore,dreamcore,True,24.131508
-outputs/baseline/clean_girl/an_animal_seed0.png,clean girl,clean girl,True,24.970268
-outputs/baseline/dark_cottagecore/an_animal_seed0.png,dark cottagecore,dark cottagecore,True,26.920256
-outputs/baseline/sunkissed/an_animal_seed0.png,sunkissed,sunkissed,True,22.368423
-outputs/baseline/cyberpunk/an_animal_seed0.png,cyberpunk,cyberpunk,True,29.693295
-outputs/baseline/dreamcore/the_sky_seed0.png,dreamcore,dreamcore,True,20.463102
-outputs/baseline/clean_girl/the_sky_seed0.png,clean girl,clean girl,True,24.243446
-outputs/baseline/dark_cottagecore/the_sky_seed0.png,dark cottagecore,dark cottagecore,True,20.634535
-outputs/baseline/sunkissed/the_sky_seed0.png,sunkissed,sunkissed,True,21.265015
-outputs/baseline/cyberpunk/the_sky_seed0.png,cyberpunk,cyberpunk,True,24.421106
-outputs/baseline/dreamcore/a_city_street_seed0.png,dreamcore,cyberpunk,False,28.541998
-outputs/baseline/clean_girl/a_city_street_seed0.png,clean girl,clean girl,True,26.710606
-outputs/baseline/dark_cottagecore/a_city_street_seed0.png,dark cottagecore,dark cottagecore,True,24.753849
-outputs/baseline/sunkissed/a_city_street_seed0.png,sunkissed,sunkissed,True,25.317617
-outputs/baseline/cyberpunk/a_city_street_seed0.png,cyberpunk,cyberpunk,True,28.692219
-outputs/baseline/dreamcore/a_building_seed0.png,dreamcore,cyberpunk,False,20.646551
-outputs/baseline/clean_girl/a_building_seed0.png,clean girl,sunkissed,False,22.33689
-outputs/baseline/dark_cottagecore/a_building_seed0.png,dark cottagecore,dark cottagecore,True,25.800995
-outputs/baseline/sunkissed/a_building_seed0.png,sunkissed,sunkissed,True,20.2651
-outputs/baseline/cyberpunk/a_building_seed0.png,cyberpunk,cyberpunk,True,30.209553
-outputs/baseline/dreamcore/a_bridge_seed0.png,dreamcore,dark cottagecore,False,25.026707
-outputs/baseline/clean_girl/a_bridge_seed0.png,clean girl,clean girl,True,24.796135
-outputs/baseline/dark_cottagecore/a_bridge_seed0.png,dark cottagecore,dark cottagecore,True,26.778858
-outputs/baseline/sunkissed/a_bridge_seed0.png,sunkissed,sunkissed,True,23.812855
-outputs/baseline/cyberpunk/a_bridge_seed0.png,cyberpunk,cyberpunk,True,26.803139
-outputs/baseline/dreamcore/a_road_seed0.png,dreamcore,dreamcore,True,28.359661
-outputs/baseline/clean_girl/a_road_seed0.png,clean girl,clean girl,True,25.60724
-outputs/baseline/dark_cottagecore/a_road_seed0.png,dark cottagecore,dark cottagecore,True,23.971468
-outputs/baseline/sunkissed/a_road_seed0.png,sunkissed,sunkissed,True,27.602016
-outputs/baseline/cyberpunk/a_road_seed0.png,cyberpunk,cyberpunk,True,28.06049
-outputs/baseline/dreamcore/a_house_seed0.png,dreamcore,dark cottagecore,False,23.182076
-outputs/baseline/clean_girl/a_house_seed0.png,clean girl,sunkissed,False,23.783861
-outputs/baseline/dark_cottagecore/a_house_seed0.png,dark cottagecore,dark cottagecore,True,27.281067
-outputs/baseline/sunkissed/a_house_seed0.png,sunkissed,sunkissed,True,24.581709
-outputs/baseline/cyberpunk/a_house_seed0.png,cyberpunk,cyberpunk,True,29.79137
-outputs/baseline/dreamcore/a_cafe_seed0.png,dreamcore,sunkissed,False,25.987875
-outputs/baseline/clean_girl/a_cafe_seed0.png,clean girl,clean girl,True,28.83934
-outputs/baseline/dark_cottagecore/a_cafe_seed0.png,dark cottagecore,dark cottagecore,True,26.412249
-outputs/baseline/sunkissed/a_cafe_seed0.png,sunkissed,sunkissed,True,27.918964
-outputs/baseline/cyberpunk/a_cafe_seed0.png,cyberpunk,cyberpunk,True,33.583717
-outputs/baseline/dreamcore/a_bedroom_seed0.png,dreamcore,clean girl,False,26.446045
-outputs/baseline/clean_girl/a_bedroom_seed0.png,clean girl,clean girl,True,24.920044
-outputs/baseline/dark_cottagecore/a_bedroom_seed0.png,dark cottagecore,dark cottagecore,True,30.452692
-outputs/baseline/sunkissed/a_bedroom_seed0.png,sunkissed,sunkissed,True,32.110588
-outputs/baseline/cyberpunk/a_bedroom_seed0.png,cyberpunk,cyberpunk,True,34.11618
-outputs/baseline/dreamcore/a_cup_of_coffee_seed0.png,dreamcore,clean girl,False,24.960033
-outputs/baseline/clean_girl/a_cup_of_coffee_seed0.png,clean girl,clean girl,True,27.022854
-outputs/baseline/dark_cottagecore/a_cup_of_coffee_seed0.png,dark cottagecore,dark cottagecore,True,25.942797
-outputs/baseline/sunkissed/a_cup_of_coffee_seed0.png,sunkissed,sunkissed,True,24.18809
-outputs/baseline/cyberpunk/a_cup_of_coffee_seed0.png,cyberpunk,cyberpunk,True,33.63892
-outputs/baseline/dreamcore/a_person_walking_seed0.png,dreamcore,cyberpunk,False,23.795732
-outputs/baseline/clean_girl/a_person_walking_seed0.png,clean girl,clean girl,True,25.582432
-outputs/baseline/dark_cottagecore/a_person_walking_seed0.png,dark cottagecore,dark cottagecore,True,25.077784
-outputs/baseline/sunkissed/a_person_walking_seed0.png,sunkissed,sunkissed,True,26.720753
-outputs/baseline/cyberpunk/a_person_walking_seed0.png,cyberpunk,cyberpunk,True,28.537243
-outputs/baseline/dreamcore/a_window_seed0.png,dreamcore,dark cottagecore,False,27.556566
-outputs/baseline/clean_girl/a_window_seed0.png,clean girl,clean girl,True,23.65014
-outputs/baseline/dark_cottagecore/a_window_seed0.png,dark cottagecore,dark cottagecore,True,27.366808
-outputs/baseline/sunkissed/a_window_seed0.png,sunkissed,sunkissed,True,26.773718
-outputs/baseline/cyberpunk/a_window_seed0.png,cyberpunk,cyberpunk,True,31.137615
+file,aesthetic,predicted,correct,clip_score,ref_sim_own,ref_predicted,ref_correct
+outputs/baseline/dreamcore/a_forest_seed0.png,dreamcore,dark cottagecore,False,21.763956,0.827373,dark cottagecore,False
+outputs/baseline/clean_girl/a_forest_seed0.png,clean girl,dark cottagecore,False,25.45609,0.7471442,dark cottagecore,False
+outputs/baseline/dark_cottagecore/a_forest_seed0.png,dark cottagecore,dark cottagecore,True,24.593834,0.81917125,dark cottagecore,True
+outputs/baseline/sunkissed/a_forest_seed0.png,sunkissed,sunkissed,True,25.193188,0.9180077,dark cottagecore,False
+outputs/baseline/cyberpunk/a_forest_seed0.png,cyberpunk,dreamcore,False,27.382236,0.7884737,dreamcore,False
+outputs/baseline/dreamcore/a_mountain_landscape_seed0.png,dreamcore,sunkissed,False,25.17974,0.8334766,dreamcore,True
+outputs/baseline/clean_girl/a_mountain_landscape_seed0.png,clean girl,clean girl,True,26.445627,0.7458283,dreamcore,False
+outputs/baseline/dark_cottagecore/a_mountain_landscape_seed0.png,dark cottagecore,dark cottagecore,True,24.441292,0.65536386,dark cottagecore,True
+outputs/baseline/sunkissed/a_mountain_landscape_seed0.png,sunkissed,sunkissed,True,25.919565,0.76426363,dreamcore,False
+outputs/baseline/cyberpunk/a_mountain_landscape_seed0.png,cyberpunk,dreamcore,False,25.199213,0.76318777,cyberpunk,True
+outputs/baseline/dreamcore/the_ocean_seed0.png,dreamcore,dreamcore,True,22.618061,0.71500635,dreamcore,True
+outputs/baseline/clean_girl/the_ocean_seed0.png,clean girl,sunkissed,False,26.005915,0.79438263,dreamcore,False
+outputs/baseline/dark_cottagecore/the_ocean_seed0.png,dark cottagecore,dark cottagecore,True,24.364222,0.7270044,dark cottagecore,True
+outputs/baseline/sunkissed/the_ocean_seed0.png,sunkissed,sunkissed,True,23.946016,0.6782917,sunkissed,True
+outputs/baseline/cyberpunk/the_ocean_seed0.png,cyberpunk,cyberpunk,True,26.191458,0.7314174,cyberpunk,True
+outputs/baseline/dreamcore/a_beach_seed0.png,dreamcore,sunkissed,False,23.865782,0.69929755,sunkissed,False
+outputs/baseline/clean_girl/a_beach_seed0.png,clean girl,sunkissed,False,23.8871,0.78662086,sunkissed,False
+outputs/baseline/dark_cottagecore/a_beach_seed0.png,dark cottagecore,dark cottagecore,True,26.770401,0.82058954,dark cottagecore,True
+outputs/baseline/sunkissed/a_beach_seed0.png,sunkissed,sunkissed,True,21.015533,0.7360168,clean girl,False
+outputs/baseline/cyberpunk/a_beach_seed0.png,cyberpunk,cyberpunk,True,30.765162,0.7594158,cyberpunk,True
+outputs/baseline/dreamcore/a_lake_seed0.png,dreamcore,dreamcore,True,25.284666,0.8245521,dreamcore,True
+outputs/baseline/clean_girl/a_lake_seed0.png,clean girl,clean girl,True,28.654713,0.7175443,dreamcore,False
+outputs/baseline/dark_cottagecore/a_lake_seed0.png,dark cottagecore,dark cottagecore,True,28.42983,0.83147085,dark cottagecore,True
+outputs/baseline/sunkissed/a_lake_seed0.png,sunkissed,sunkissed,True,22.398605,0.8324735,sunkissed,True
+outputs/baseline/cyberpunk/a_lake_seed0.png,cyberpunk,cyberpunk,True,26.379044,0.79573333,cyberpunk,True
+outputs/baseline/dreamcore/a_flower_field_seed0.png,dreamcore,dreamcore,True,27.733505,0.76813775,clean girl,False
+outputs/baseline/clean_girl/a_flower_field_seed0.png,clean girl,clean girl,True,27.223734,0.7604129,clean girl,True
+outputs/baseline/dark_cottagecore/a_flower_field_seed0.png,dark cottagecore,dark cottagecore,True,26.81126,0.846967,dreamcore,False
+outputs/baseline/sunkissed/a_flower_field_seed0.png,sunkissed,sunkissed,True,27.986643,0.83962905,clean girl,False
+outputs/baseline/cyberpunk/a_flower_field_seed0.png,cyberpunk,cyberpunk,True,30.1031,0.6753389,cyberpunk,True
+outputs/baseline/dreamcore/a_garden_seed0.png,dreamcore,dark cottagecore,False,23.051136,0.73853344,clean girl,False
+outputs/baseline/clean_girl/a_garden_seed0.png,clean girl,clean girl,True,26.603216,0.74262154,clean girl,True
+outputs/baseline/dark_cottagecore/a_garden_seed0.png,dark cottagecore,dark cottagecore,True,27.90158,0.76083374,dark cottagecore,True
+outputs/baseline/sunkissed/a_garden_seed0.png,sunkissed,sunkissed,True,24.275564,0.75377166,clean girl,False
+outputs/baseline/cyberpunk/a_garden_seed0.png,cyberpunk,cyberpunk,True,30.231016,0.67545444,cyberpunk,True
+outputs/baseline/dreamcore/a_plant_seed0.png,dreamcore,dreamcore,True,26.2344,0.6439047,clean girl,False
+outputs/baseline/clean_girl/a_plant_seed0.png,clean girl,clean girl,True,26.816767,0.6749527,clean girl,True
+outputs/baseline/dark_cottagecore/a_plant_seed0.png,dark cottagecore,dark cottagecore,True,25.554392,0.80311257,dark cottagecore,True
+outputs/baseline/sunkissed/a_plant_seed0.png,sunkissed,sunkissed,True,27.493881,0.8024193,clean girl,False
+outputs/baseline/cyberpunk/a_plant_seed0.png,cyberpunk,cyberpunk,True,31.894154,0.7317699,clean girl,False
+outputs/baseline/dreamcore/an_animal_seed0.png,dreamcore,dreamcore,True,24.131508,0.66912997,clean girl,False
+outputs/baseline/clean_girl/an_animal_seed0.png,clean girl,clean girl,True,24.970268,0.6137754,clean girl,True
+outputs/baseline/dark_cottagecore/an_animal_seed0.png,dark cottagecore,dark cottagecore,True,26.920256,0.69611186,dark cottagecore,True
+outputs/baseline/sunkissed/an_animal_seed0.png,sunkissed,sunkissed,True,22.368423,0.68165034,dark cottagecore,False
+outputs/baseline/cyberpunk/an_animal_seed0.png,cyberpunk,cyberpunk,True,29.693295,0.6021103,cyberpunk,True
+outputs/baseline/dreamcore/the_sky_seed0.png,dreamcore,dreamcore,True,20.463102,0.80660117,dreamcore,True
+outputs/baseline/clean_girl/the_sky_seed0.png,clean girl,clean girl,True,24.243446,0.7351456,dreamcore,False
+outputs/baseline/dark_cottagecore/the_sky_seed0.png,dark cottagecore,dark cottagecore,True,20.634535,0.8511931,dark cottagecore,True
+outputs/baseline/sunkissed/the_sky_seed0.png,sunkissed,sunkissed,True,21.265015,0.62456,clean girl,False
+outputs/baseline/cyberpunk/the_sky_seed0.png,cyberpunk,cyberpunk,True,24.421106,0.82293683,cyberpunk,True
+outputs/baseline/dreamcore/a_city_street_seed0.png,dreamcore,cyberpunk,False,28.541998,0.7347773,cyberpunk,False
+outputs/baseline/clean_girl/a_city_street_seed0.png,clean girl,clean girl,True,26.710606,0.7638865,cyberpunk,False
+outputs/baseline/dark_cottagecore/a_city_street_seed0.png,dark cottagecore,dark cottagecore,True,24.753849,0.70665985,cyberpunk,False
+outputs/baseline/sunkissed/a_city_street_seed0.png,sunkissed,sunkissed,True,25.317617,0.7846091,cyberpunk,False
+outputs/baseline/cyberpunk/a_city_street_seed0.png,cyberpunk,cyberpunk,True,28.692219,0.82049465,cyberpunk,True
+outputs/baseline/dreamcore/a_building_seed0.png,dreamcore,cyberpunk,False,20.646551,0.7693682,cyberpunk,False
+outputs/baseline/clean_girl/a_building_seed0.png,clean girl,sunkissed,False,22.33689,0.7891518,cyberpunk,False
+outputs/baseline/dark_cottagecore/a_building_seed0.png,dark cottagecore,dark cottagecore,True,25.800995,0.8273377,dark cottagecore,True
+outputs/baseline/sunkissed/a_building_seed0.png,sunkissed,sunkissed,True,20.2651,0.77969205,cyberpunk,False
+outputs/baseline/cyberpunk/a_building_seed0.png,cyberpunk,cyberpunk,True,30.209553,0.74449295,cyberpunk,True
+outputs/baseline/dreamcore/a_bridge_seed0.png,dreamcore,dark cottagecore,False,25.026707,0.7429441,dark cottagecore,False
+outputs/baseline/clean_girl/a_bridge_seed0.png,clean girl,clean girl,True,24.796135,0.69405514,dark cottagecore,False
+outputs/baseline/dark_cottagecore/a_bridge_seed0.png,dark cottagecore,dark cottagecore,True,26.778858,0.8526171,dark cottagecore,True
+outputs/baseline/sunkissed/a_bridge_seed0.png,sunkissed,sunkissed,True,23.812855,0.85525614,sunkissed,True
+outputs/baseline/cyberpunk/a_bridge_seed0.png,cyberpunk,cyberpunk,True,26.803139,0.7456872,cyberpunk,True
+outputs/baseline/dreamcore/a_road_seed0.png,dreamcore,dreamcore,True,28.359661,0.77640045,dreamcore,True
+outputs/baseline/clean_girl/a_road_seed0.png,clean girl,clean girl,True,25.60724,0.7263793,cyberpunk,False
+outputs/baseline/dark_cottagecore/a_road_seed0.png,dark cottagecore,dark cottagecore,True,23.971468,0.90962166,dark cottagecore,True
+outputs/baseline/sunkissed/a_road_seed0.png,sunkissed,sunkissed,True,27.602016,0.86391866,sunkissed,True
+outputs/baseline/cyberpunk/a_road_seed0.png,cyberpunk,cyberpunk,True,28.06049,0.78069305,cyberpunk,True
+outputs/baseline/dreamcore/a_house_seed0.png,dreamcore,dark cottagecore,False,23.182076,0.7056419,dark cottagecore,False
+outputs/baseline/clean_girl/a_house_seed0.png,clean girl,sunkissed,False,23.783861,0.71935934,clean girl,True
+outputs/baseline/dark_cottagecore/a_house_seed0.png,dark cottagecore,dark cottagecore,True,27.281067,0.7909272,dark cottagecore,True
+outputs/baseline/sunkissed/a_house_seed0.png,sunkissed,sunkissed,True,24.581709,0.73766583,clean girl,False
+outputs/baseline/cyberpunk/a_house_seed0.png,cyberpunk,cyberpunk,True,29.79137,0.7073984,cyberpunk,True
+outputs/baseline/dreamcore/a_cafe_seed0.png,dreamcore,sunkissed,False,25.987875,0.6832378,cyberpunk,False
+outputs/baseline/clean_girl/a_cafe_seed0.png,clean girl,clean girl,True,28.83934,0.6728492,cyberpunk,False
+outputs/baseline/dark_cottagecore/a_cafe_seed0.png,dark cottagecore,dark cottagecore,True,26.412249,0.8378475,cyberpunk,False
+outputs/baseline/sunkissed/a_cafe_seed0.png,sunkissed,sunkissed,True,27.918964,0.706351,cyberpunk,False
+outputs/baseline/cyberpunk/a_cafe_seed0.png,cyberpunk,cyberpunk,True,33.583717,0.7544322,cyberpunk,True
+outputs/baseline/dreamcore/a_bedroom_seed0.png,dreamcore,clean girl,False,26.446045,0.65891325,clean girl,False
+outputs/baseline/clean_girl/a_bedroom_seed0.png,clean girl,clean girl,True,24.920044,0.6774044,clean girl,True
+outputs/baseline/dark_cottagecore/a_bedroom_seed0.png,dark cottagecore,dark cottagecore,True,30.452692,0.7056088,dark cottagecore,True
+outputs/baseline/sunkissed/a_bedroom_seed0.png,sunkissed,sunkissed,True,32.110588,0.6637519,clean girl,False
+outputs/baseline/cyberpunk/a_bedroom_seed0.png,cyberpunk,cyberpunk,True,34.11618,0.69319046,cyberpunk,True
+outputs/baseline/dreamcore/a_cup_of_coffee_seed0.png,dreamcore,clean girl,False,24.960033,0.7661538,clean girl,False
+outputs/baseline/clean_girl/a_cup_of_coffee_seed0.png,clean girl,clean girl,True,27.022854,0.6912273,clean girl,True
+outputs/baseline/dark_cottagecore/a_cup_of_coffee_seed0.png,dark cottagecore,dark cottagecore,True,25.942797,0.8294608,dark cottagecore,True
+outputs/baseline/sunkissed/a_cup_of_coffee_seed0.png,sunkissed,sunkissed,True,24.18809,0.81562155,clean girl,False
+outputs/baseline/cyberpunk/a_cup_of_coffee_seed0.png,cyberpunk,cyberpunk,True,33.63892,0.7392555,cyberpunk,True
+outputs/baseline/dreamcore/a_person_walking_seed0.png,dreamcore,cyberpunk,False,23.795732,0.77519,cyberpunk,False
+outputs/baseline/clean_girl/a_person_walking_seed0.png,clean girl,clean girl,True,25.582432,0.6536281,cyberpunk,False
+outputs/baseline/dark_cottagecore/a_person_walking_seed0.png,dark cottagecore,dark cottagecore,True,25.077784,0.6645843,dark cottagecore,True
+outputs/baseline/sunkissed/a_person_walking_seed0.png,sunkissed,sunkissed,True,26.720753,0.828555,cyberpunk,False
+outputs/baseline/cyberpunk/a_person_walking_seed0.png,cyberpunk,cyberpunk,True,28.537243,0.80710745,cyberpunk,True
+outputs/baseline/dreamcore/a_window_seed0.png,dreamcore,dark cottagecore,False,27.556566,0.80417234,dark cottagecore,False
+outputs/baseline/clean_girl/a_window_seed0.png,clean girl,clean girl,True,23.65014,0.701905,clean girl,True
+outputs/baseline/dark_cottagecore/a_window_seed0.png,dark cottagecore,dark cottagecore,True,27.366808,0.8012822,dark cottagecore,True
+outputs/baseline/sunkissed/a_window_seed0.png,sunkissed,sunkissed,True,26.773718,0.747562,clean girl,False
+outputs/baseline/cyberpunk/a_window_seed0.png,cyberpunk,cyberpunk,True,31.137615,0.74681234,cyberpunk,True

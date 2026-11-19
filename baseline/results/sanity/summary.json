@@ -11,37 +11,49 @@
       "aesthetic": "dreamcore",
       "n": 20,
       "accuracy": 0.3,
-      "accuracy_se": 0.10246950765959598
+      "accuracy_se": 0.10246950765959598,
+      "ref_accuracy": 0.55,
+      "ref_accuracy_se": 0.11124297730643495
     },
     {
       "aesthetic": "clean girl",
       "n": 20,
       "accuracy": 0.75,
-      "accuracy_se": 0.09682458365518543
+      "accuracy_se": 0.09682458365518543,
+      "ref_accuracy": 0.9,
+      "ref_accuracy_se": 0.06708203932499368
     },
     {
       "aesthetic": "dark cottagecore",
       "n": 20,
       "accuracy": 0.85,
-      "accuracy_se": 0.07984359711335656
+      "accuracy_se": 0.07984359711335656,
+      "ref_accuracy": 0.55,
+      "ref_accuracy_se": 0.11124297730643495
     },
     {
       "aesthetic": "sunkissed",
       "n": 20,
       "accuracy": 0.6,
-      "accuracy_se": 0.10954451150103323
+      "accuracy_se": 0.10954451150103323,
+      "ref_accuracy": 0.8,
+      "ref_accuracy_se": 0.08944271909999157
     },
     {
       "aesthetic": "cyberpunk",
       "n": 20,
       "accuracy": 0.8,
-      "accuracy_se": 0.08944271909999157
+      "accuracy_se": 0.08944271909999157,
+      "ref_accuracy": 0.95,
+      "ref_accuracy_se": 0.04873397172404484
     },
     {
       "aesthetic": "ALL",
       "n": 100,
       "accuracy": 0.66,
-      "accuracy_se": 0.04737087712930804
+      "accuracy_se": 0.04737087712930804,
+      "ref_accuracy": 0.75,
+      "ref_accuracy_se": 0.04330127018922193
     }
   ]
 }

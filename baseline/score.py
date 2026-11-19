@@ -96,14 +96,36 @@ def load_real(real_dir):
     return paths, labels, None
 
 
-def plot_confusion(df, path, title):
-    cm = pd.crosstab(df["aesthetic"], df["predicted"]).reindex(index=AESTHETICS, columns=AESTHETICS, fill_value=0)
+def reference_centroids(emb, labels):
+    """Average CLIP image embedding of the real photos of each aesthetic (one 'prototype' per aesthetic)."""
+    labels = np.array(labels)
+    return F.normalize(torch.stack([emb[torch.from_numpy(labels == a)].mean(0) for a in AESTHETICS]), dim=-1)
+
+
+def leave_one_out_predict(emb, labels):
+    """Nearest-centroid prediction for real photos, leaving each photo out of its own centroid."""
+    labels = np.array(labels)
+    sums = torch.stack([emb[torch.from_numpy(labels == a)].sum(0) for a in AESTHETICS])
+    counts = torch.tensor([(labels == a).sum() for a in AESTHETICS], dtype=emb.dtype)
+    preds = []
+    for x, a in zip(emb, labels):
+        k = AESTHETICS.index(a)
+        s, c = sums.clone(), counts.clone()
+        s[k] -= x
+        c[k] -= 1
+        cent = F.normalize(s / c.clamp(min=1)[:, None], dim=-1)
+        preds.append(int((cent @ x).argmax()))
+    return preds
+
+
+def plot_confusion(df, path, title, pred_col="predicted", xlabel="CLIP's guess"):
+    cm = pd.crosstab(df["aesthetic"], df[pred_col]).reindex(index=AESTHETICS, columns=AESTHETICS, fill_value=0)
     norm = cm.div(cm.sum(1).replace(0, 1), axis=0)
     fig, ax = plt.subplots(figsize=(6, 5))
     ax.imshow(norm.values, cmap="Blues", vmin=0, vmax=1)
     ax.set_xticks(range(len(AESTHETICS)), AESTHETICS, rotation=30, ha="right")
     ax.set_yticks(range(len(AESTHETICS)), AESTHETICS)
-    ax.set_xlabel("CLIP's guess")
+    ax.set_xlabel(xlabel)
     ax.set_ylabel("Target aesthetic")
     ax.set_title(title)
     for i in range(len(AESTHETICS)):
@@ -120,6 +142,8 @@ def main():
     src = p.add_mutually_exclusive_group(required=True)
     src.add_argument("--images", help="folder written by generate.py")
     src.add_argument("--real_dir", help="folder of real photos, one subfolder per aesthetic")
+    p.add_argument("--reference_dir", default=None,
+                   help="real photos per aesthetic; adds a metric grounded in what the community's photos look like")
     p.add_argument("--out", required=True)
     args = p.parse_args()
 
@@ -138,6 +162,21 @@ def main():
         txt = embed_texts(model, proc, prompts, device)
         df["clip_score"] = (100 * (img * txt).sum(-1).clamp(min=0)).numpy()
 
+    # Reference metric: is the image closest to the REAL photos of its target aesthetic?
+    if args.real_dir:
+        ref_pred = leave_one_out_predict(img, labels)
+    elif args.reference_dir:
+        rpaths, rlabels, _ = load_real(args.reference_dir)
+        cent = reference_centroids(embed_images(model, proc, rpaths, device), rlabels)
+        sims = img @ cent.T
+        ref_pred = sims.argmax(1).tolist()
+        df["ref_sim_own"] = sims[torch.arange(len(df)), torch.tensor([AESTHETICS.index(a) for a in labels])].numpy()
+    else:
+        ref_pred = None
+    if ref_pred is not None:
+        df["ref_predicted"] = [AESTHETICS[k] for k in ref_pred]
+        df["ref_correct"] = df["aesthetic"] == df["ref_predicted"]
+
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     df.to_csv(out / "per_image.csv", index=False)
@@ -149,6 +188,11 @@ def main():
         row = dict(aesthetic=a, n=n, accuracy=acc, accuracy_se=math.sqrt(acc * (1 - acc) / n) if n else float("nan"))
         if "clip_score" in g:
             row.update(clip_score_mean=g["clip_score"].mean(), clip_score_std=g["clip_score"].std())
+        if "ref_correct" in g:
+            r = g["ref_correct"].mean() if n else float("nan")
+            row.update(ref_accuracy=r, ref_accuracy_se=math.sqrt(r * (1 - r) / n) if n else float("nan"))
+        if "ref_sim_own" in g:
+            row.update(ref_sim_own_mean=g["ref_sim_own"].mean())
         rows.append(row)
     summary = pd.DataFrame(rows)
     summary.to_csv(out / "summary.csv", index=False)
@@ -161,6 +205,9 @@ def main():
 
     title = "Real Unsplash photos" if args.real_dir else "Baseline: SDXL + prompt"
     plot_confusion(df, out / "confusion.png", title)
+    if "ref_predicted" in df:
+        plot_confusion(df, out / "confusion_reference.png", title + " (vs. real photos)",
+                       pred_col="ref_predicted", xlabel="Closest real-photo aesthetic")
     (out / "summary.json").write_text(json.dumps(dict(clip_model=CLIP_ID, templates=TEMPLATES,
                                                       results=summary.to_dict("records")), indent=2, default=float))
     print("\n".join(lines))

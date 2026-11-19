@@ -1,0 +1,8 @@
+torch
+diffusers>=0.27
+transformers>=4.40
+accelerate
+safetensors
+pillow
+pandas
+matplotlib

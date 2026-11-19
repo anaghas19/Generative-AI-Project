@@ -1,0 +1,47 @@
+{
+  "clip_model": "openai/clip-vit-large-patch14",
+  "templates": [
+    "a photo with a {} aesthetic.",
+    "an image in {} style.",
+    "{} aesthetic.",
+    "a {} style picture."
+  ],
+  "results": [
+    {
+      "aesthetic": "dreamcore",
+      "n": 20,
+      "accuracy": 0.3,
+      "accuracy_se": 0.10246950765959598
+    },
+    {
+      "aesthetic": "clean girl",
+      "n": 20,
+      "accuracy": 0.75,
+      "accuracy_se": 0.09682458365518543
+    },
+    {
+      "aesthetic": "dark cottagecore",
+      "n": 20,
+      "accuracy": 0.85,
+      "accuracy_se": 0.07984359711335656
+    },
+    {
+      "aesthetic": "sunkissed",
+      "n": 20,
+      "accuracy": 0.6,
+      "accuracy_se": 0.10954451150103323
+    },
+    {
+      "aesthetic": "cyberpunk",
+      "n": 20,
+      "accuracy": 0.8,
+      "accuracy_se": 0.08944271909999157
+    },
+    {
+      "aesthetic": "ALL",
+      "n": 100,
+      "accuracy": 0.66,
+      "accuracy_se": 0.04737087712930804
+    }
+  ]
+}

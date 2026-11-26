@@ -4,3 +4,5 @@ unsplash-research-dataset-lite-latest/colors.tsv000
 unsplash-research-dataset-lite-latest/keywords.tsv000
 unsplash-research-dataset-lite-latest/collections.tsv000
 unsplash-research-dataset-lite-latest/conversions.tsv000
+reward_*/images/
+reward_*/emb.npz

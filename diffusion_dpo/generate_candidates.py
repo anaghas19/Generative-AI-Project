@@ -70,7 +70,7 @@ def main():
     )
     p.add_argument("--out", required=True)
     p.add_argument("--seeds", type=int, nargs="+",
-                   default=[0, 1, 2, 3])
+               default=[0, 1, 2, 3, 4, 5])
     p.add_argument("--steps", type=int, default=30)
     p.add_argument("--guidance", type=float, default=7.0)
     p.add_argument("--resolution", type=int, default=1024)

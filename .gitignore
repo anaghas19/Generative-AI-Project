@@ -6,3 +6,11 @@ unsplash-research-dataset-lite-latest/collections.tsv000
 unsplash-research-dataset-lite-latest/conversions.tsv000
 reward_*/images/
 reward_*/emb.npz
+
+# System and Python artifacts
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints/

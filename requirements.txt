@@ -1,0 +1,17 @@
+# Install a CUDA-compatible PyTorch build for the target GPU first.
+# Unpinned dependency inventory; not an exact environment lockfile.
+torch
+diffusers
+transformers
+accelerate
+peft
+safetensors
+numpy
+pandas
+pyarrow
+pillow
+matplotlib
+requests
+tqdm
+ImageHash
+tabulate

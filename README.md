@@ -1,6 +1,6 @@
 # Art of Alignment: Community-Informed Reward Learning for Text-to-Image Generation
 
-**Anagha Srinivasan, Kesia Ann Vino, Sandarsita Guntupalli** — CMU 10-423/623/723 Generative AI, Fall 2026.
+**Anagha Srinivasan, Kesia Ann Vino, Sandarsita Guntupalli** 
 
 ## Overview
 
@@ -125,4 +125,3 @@ Project-specific code includes the Unsplash preference construction, reward-head
 - ImageReward: Xu et al., *ImageReward: Learning and Evaluating Human Preferences for Text-to-Image Generation*. Our replication uses the authors' pretrained model and evaluation data; its reported result is described in the report.
 - Libraries: PyTorch, Hugging Face Diffusers, Transformers and PEFT; other dependencies are listed in `requirements.txt`.
 
-See the final report for experimental results, research decisions, human contributions and AI-assistance disclosure. AI-assisted documentation should be reviewed alongside the source files before submission.

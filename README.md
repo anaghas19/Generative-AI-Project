@@ -1,9 +1,10 @@
 # Art of Alignment: Community-Informed Reward Learning for Text-to-Image Generation
 
-## Paper and Poster
+## Paper, Poster, and Experimental Artifacts
 
 - [Final Research Paper](docs/Final_Executive_Summary.pdf)
 - [Project Poster](docs/Poster.pdf)
+- [Model Checkpoints and Experimental Results](https://drive.google.com/drive/folders/1eP5DMI585NzUiOrQblaiB4ZiRbWiELWV)
 
 This project was conducted as part of Carnegie Mellon University's
 Generative AI course, Fall 2026.

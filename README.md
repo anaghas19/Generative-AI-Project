@@ -2,8 +2,8 @@
 
 ## Paper and Poster
 
-- [Final Research Paper](docs/paper.pdf)
-- [Project Poster](docs/poster.pdf)
+- [Final Research Paper](docs/Final_Executive_Summary.pdf)
+- [Project Poster](docs/Poster.pdf)
 
 This project was conducted as part of Carnegie Mellon University's
 Generative AI course, Fall 2026.

@@ -1,6 +1,14 @@
 # Art of Alignment: Community-Informed Reward Learning for Text-to-Image Generation
 
-**Anagha Srinivasan, Kesia Ann Vino, Sandarsita Guntupalli** 
+## Paper and Poster
+
+- [Final Research Paper](docs/paper.pdf)
+- [Project Poster](docs/poster.pdf)
+
+This project was conducted as part of Carnegie Mellon University's
+Generative AI course, Fall 2026.
+
+**Authors:** Anagha Srinivasan, Kesia Ann Vino, Sandarsita Guntupalli
 
 ## Overview
 
